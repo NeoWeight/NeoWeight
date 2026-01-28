@@ -1,55 +1,23 @@
-# Hi, I'm Neo
+# Neo
 
-Computer Science student at the **University of Surrey**, with interests in **full-stack development, machine learning, AI, and data-driven systems**.
+Computer Science student at the **University of Surrey**, focused on **full-stack development, AI/ML, and data-driven systems**.
 
----
+## About
 
-## About Me
+* **First Class** in Year 1
+* Self-taught **Django**
+* Seeking an **Industrial Placement**
 
-* Studying **Computer Science BSc (Hons)**
-* Achieved a **First Class** in Year 1
-* **Self-taught Django**, with a strong focus on backend and data-oriented development
-* Seeking an **Industrial Placement** to gain real-world engineering experience
+## Skills
 
----
+**Languages:** Python, Java, C++, SQL
+**Frameworks / Tech:** Django, relational databases (PostgreSQL / SQLite)
+**Concepts:** Full-stack development, data modelling, introductory ML/AI
 
-## Technical Skills
+## Current
 
-**Languages**
-
-* Python
-* Java
-* C++
-* SQL
-
-**Frameworks & Technologies**
-
-* Django
-* Relational databases (PostgreSQL / SQLite)
-
-**Concepts**
-
-* Full-stack web development
-* Data modelling and data workflows
-* Introductory machine learning and AI
-
----
-
-## Current Work
-
-**AI-powered fitness tracker** — a full-stack application combining data tracking with machine-learning-driven insights.
-
----
-
-## Interests
-
-* Full-stack systems
-* Machine learning and AI
-* Data-focused applications
-* Learning through building
-
----
+Working on **Fitra**, an AI-powered fitness tracker.
 
 ## Contact
 
-* LinkedIn: [https://www.linkedin.com/in/neo-weight-6ba332286/](https://www.linkedin.com/in/neo-weight-6ba332286/)
+LinkedIn: [NeoWeight](https://www.linkedin.com/in/neo-weight-6ba332286/)
